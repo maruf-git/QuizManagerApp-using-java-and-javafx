@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox alignment="CENTER_LEFT" spacing="15.0" style="-fx-background-color: #FFFFFF; -fx-padding: 15px; -fx-background-radius: 8px; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 5, 0, 0, 2);" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <VBox HBox.hgrow="ALWAYS">
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <children>
+                        <Label fx:id="quizTitleLabel" text="Quiz Title Placeholder">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="statusLabel" style="-fx-background-color: #e0e0e0; -fx-padding: 3px 8px; -fx-background-radius: 10px;" text="Status" />
+                    </children>
+                </HBox>
+                <!-- এই লেবেলটি এখন কোর্স কোড, ডিপার্টমেন্ট এবং সেশন দেখাবে -->
+                <Label fx:id="detailsLabel" text="Course: Placeholder | Dept: Placeholder | Session: Placeholder" textFill="#555555" />
+            </children>
+        </VBox>
+        <!-- বাটনগুলো এখানে ডাইনামিকভাবে যোগ করা হবে -->
+        <HBox fx:id="actionButtonContainer" alignment="CENTER_RIGHT" spacing="10.0" />
+    </children>
+</HBox>

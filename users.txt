@@ -1,0 +1,5 @@
+s1@gmail.com,123456,Md Maruf,CSE,Student,2102027,2020-2021,file:/C:/Users/maruf/Downloads/s1.jpg
+t1@gmail.com,123456,Md Mamun Ur Rashid,CSE,Teacher,N/A,N/A,file:/C:/Users/maruf/Downloads/t2.jpg
+t2@gmail.com,123456,Pankaj Bhoumick,CSE,Teacher,N/A,N/A,file:/C:/Users/maruf/Downloads/t1.jpg
+s2@gmail.com,123456,Orion,CSE,Student,2102025,2020-2021,file:/C:/Users/maruf/Downloads/s2.jpg
+s3@gmail.com,123456,Hasib,CSE,Student,2202023,2021-2022,file:/C:/Users/maruf/Downloads/s1.jpg

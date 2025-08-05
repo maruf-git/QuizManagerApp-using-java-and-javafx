@@ -1,0 +1,71 @@
+/* General Styling */
+.root {
+    -fx-font-family: 'Arial';
+    -fx-background-color: #F4F7FC;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    -fx-background-color: #FFFFFF;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+
+.profile-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.profile-email {
+    -fx-font-size: 12px;
+    -fx-text-fill: #777777;
+}
+
+.profile-details-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555555;
+}
+
+/* Logout Button Styling */
+.logout-button {
+    -fx-background-color: #FF6B6B;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20px;
+    -fx-padding: 10px 20px;
+}
+.logout-button:hover {
+    -fx-background-color: #E05252;
+}
+
+/* Main Content Area Styling */
+.main-content {
+    -fx-padding: 20px;
+}
+
+.dashboard-header {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+}
+
+/* Card Styling for lists */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 5, 0, 0, 2);
+}
+
+/* Primary Button Styling */
+.primary-button {
+    -fx-background-color: #4A90E2;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px 25px;
+}
+.primary-button:hover {
+    -fx-background-color: #357ABD;
+}

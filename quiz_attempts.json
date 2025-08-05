@@ -1,0 +1,20 @@
+[
+  {
+    "attemptId": "b52b635d-8e20-463d-8cf7-77de5abdd4f1",
+    "quizId": "de06c975-1b82-4eed-9fa4-4347fc05a5ec",
+    "studentEmail": "s1@gmail.com",
+    "answers": {
+      "b90ba3bf-cddf-4336-8dd8-dfd029854a50": 0,
+      "ff403a73-702a-4005-8c2a-5dcf2df85d26": 1
+    }
+  },
+  {
+    "attemptId": "910f0026-bdc3-4054-b918-57bb59f43fef",
+    "quizId": "de06c975-1b82-4eed-9fa4-4347fc05a5ec",
+    "studentEmail": "s2@gmail.com",
+    "answers": {
+      "b90ba3bf-cddf-4336-8dd8-dfd029854a50": 0,
+      "ff403a73-702a-4005-8c2a-5dcf2df85d26": 0
+    }
+  }
+]

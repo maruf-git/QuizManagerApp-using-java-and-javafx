@@ -1,0 +1,68 @@
+[
+  {
+    "quizId": "de06c975-1b82-4eed-9fa4-4347fc05a5ec",
+    "title": "Test 1",
+    "courseCode": "CSE202",
+    "department": "CSE",
+    "session": "2020-2021",
+    "startDateTime": "2025-08-05T16:17:00",
+    "durationMinutes": 3,
+    "totalMarks": 10.0,
+    "creatorEmail": "t1@gmail.com",
+    "questions": [
+      {
+        "id": "b90ba3bf-cddf-4336-8dd8-dfd029854a50",
+        "questionText": "Q1",
+        "options": [
+          "aa",
+          "ssfd"
+        ],
+        "correctAnswerIndex": 0,
+        "marks": 5.0
+      },
+      {
+        "id": "ff403a73-702a-4005-8c2a-5dcf2df85d26",
+        "questionText": "Q2",
+        "options": [
+          "fa",
+          "bb"
+        ],
+        "correctAnswerIndex": 1,
+        "marks": 5.0
+      }
+    ]
+  },
+  {
+    "quizId": "dfb772f0-f82a-4dd2-bbe1-65fa8618025b",
+    "title": "Test 2",
+    "courseCode": "CSE251",
+    "department": "CSE",
+    "session": "2020-2021",
+    "startDateTime": "2025-08-05T20:30:00",
+    "durationMinutes": 20,
+    "totalMarks": 10.0,
+    "creatorEmail": "t1@gmail.com",
+    "questions": [
+      {
+        "id": "97967ea6-b2cc-4752-9fb8-48f0efa5b9ed",
+        "questionText": "Q1",
+        "options": [
+          "aa",
+          "bb"
+        ],
+        "correctAnswerIndex": 0,
+        "marks": 5.0
+      },
+      {
+        "id": "926e5ed0-697a-423b-be2c-3a0d3474eaac",
+        "questionText": "Q2",
+        "options": [
+          "aa",
+          "bb"
+        ],
+        "correctAnswerIndex": 0,
+        "marks": 5.0
+      }
+    ]
+  }
+]
