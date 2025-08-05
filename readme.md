@@ -1,5 +1,3 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
-
 # QuizManager
 
 A comprehensive JavaFX-based quiz management system designed for educational institutions. This project supports multiple user roles (Teacher and Student) and delivers a complete platform for creating, managing, and taking quizzes with real-time results and PDF report generation.
